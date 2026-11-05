@@ -1,0 +1,430 @@
+{
+  "ym": "2026-10",
+  "published": "2026-11-05",
+  "summary": "首度單月虧損，換股日兩起執行事故",
+  "account_ret": -0.0401,
+  "account_value": 966942,
+  "diff_reason": "對全倉 −12.87% 的 8.9pp 缺口，幾乎全部來自倉位：帳戶僅投入約 47%，現金擋掉了過半跌幅。對模型實際線 −5.71% 領先 1.7pp，但這主要是結算時點差：模型以 11/2 開盤結算當月（10/30 收盤到 11/2 開盤又跌一段），帳戶快照取在 10/30 收盤——那段跌幅會記進帳戶的十一月，不是真的跑贏。",
+  "turnover": {
+    "sell": 7,
+    "buy": 7,
+    "keep": 13
+  },
+  "episode": "換股日 11/2 兩起執行事故。其一：旭然買單照規則掛漲停價保成交，但其零股掛單簿極薄（近 5 日均成交值僅 0.57 億），9:10 首撮直接撮在漲停 113.5——整股市場當天最高不過 107.5，等於多付約 2,500 的「薄市漲停稅」。其二：冠西電漏掛買單，當天平盤開出並未鎖漲停，純屬人為疏失；11/5 以 328 補買 63 股，比 10/30 收盤 354 低 7%，這次漏單反而撿到便宜，但疏失記疏失。其餘 13 筆全數正常成交。",
+  "review": "（本期復盤由作者親筆，近日補上。）",
+  "mailbag": null,
+  "errata": null,
+  "data_through": "2026-11-05",
+  "holdings": [
+    {
+      "code": "TWSE:6672",
+      "name": "騰輝電子-KY",
+      "entry": 369.0,
+      "exit": 526.0,
+      "ret": 0.4255,
+      "note": "續抱",
+      "weight": 0.0629,
+      "shares": 81,
+      "cost": 29889
+    },
+    {
+      "code": "TWSE:1303",
+      "name": "南亞",
+      "entry": 255.5,
+      "exit": 296.0,
+      "ret": 0.1585,
+      "note": "續抱",
+      "weight": 0.0495,
+      "shares": 92,
+      "cost": 23506
+    },
+    {
+      "code": "TWSE:6213",
+      "name": "聯茂",
+      "entry": 623.0,
+      "exit": 687.0,
+      "ret": 0.1027,
+      "note": "續抱",
+      "weight": 0.0538,
+      "shares": 41,
+      "cost": 25543
+    },
+    {
+      "code": "TPEX:3498",
+      "name": "陽程",
+      "entry": 229.0,
+      "exit": 237.5,
+      "ret": 0.0371,
+      "note": "續抱",
+      "weight": 0.0516,
+      "shares": 107,
+      "cost": 24503
+    },
+    {
+      "code": "TPEX:3441",
+      "name": "聯一光",
+      "entry": 184.5,
+      "exit": 177.5,
+      "ret": -0.0379,
+      "note": "續抱",
+      "weight": 0.0633,
+      "shares": 163,
+      "cost": 30073
+    },
+    {
+      "code": "TWSE:3189",
+      "name": "景碩",
+      "entry": 970.0,
+      "exit": 908.0,
+      "ret": -0.0639,
+      "note": "賣出",
+      "weight": 0.0551,
+      "shares": 27,
+      "cost": 26190
+    },
+    {
+      "code": "TPEX:6173",
+      "name": "信昌電",
+      "entry": 289.5,
+      "exit": 270.5,
+      "ret": -0.0656,
+      "note": "續抱",
+      "weight": 0.0475,
+      "shares": 78,
+      "cost": 22581
+    },
+    {
+      "code": "TWSE:3008",
+      "name": "大立光",
+      "entry": 5945.0,
+      "exit": 5430.0,
+      "ret": -0.0866,
+      "note": "續抱",
+      "weight": 0.0376,
+      "shares": 3,
+      "cost": 17835
+    },
+    {
+      "code": "TWSE:3026",
+      "name": "禾伸堂",
+      "entry": 804.0,
+      "exit": 707.0,
+      "ret": -0.1206,
+      "note": "續抱",
+      "weight": 0.0474,
+      "shares": 28,
+      "cost": 22512
+    },
+    {
+      "code": "TWSE:2426",
+      "name": "鼎元",
+      "entry": 104.0,
+      "exit": 87.3,
+      "ret": -0.1606,
+      "note": "賣出",
+      "weight": 0.0497,
+      "shares": 227,
+      "cost": 23608
+    },
+    {
+      "code": "TWSE:6226",
+      "name": "光鼎",
+      "entry": 45.1,
+      "exit": 37.65,
+      "ret": -0.1652,
+      "note": "續抱",
+      "weight": 0.0667,
+      "shares": 702,
+      "cost": 31660
+    },
+    {
+      "code": "TPEX:6538",
+      "name": "倉和",
+      "entry": 356.0,
+      "exit": 290.5,
+      "ret": -0.184,
+      "note": "續抱",
+      "weight": 0.0472,
+      "shares": 63,
+      "cost": 22428
+    },
+    {
+      "code": "TWSE:8039",
+      "name": "台虹",
+      "entry": 300.5,
+      "exit": 245.0,
+      "ret": -0.1847,
+      "note": "續抱",
+      "weight": 0.043,
+      "shares": 68,
+      "cost": 20434
+    },
+    {
+      "code": "TWSE:2059",
+      "name": "川湖",
+      "entry": 12055.0,
+      "exit": 9600.0,
+      "ret": -0.2036,
+      "note": "賣出",
+      "weight": 0.0508,
+      "shares": 2,
+      "cost": 24110
+    },
+    {
+      "code": "TPEX:4939",
+      "name": "亞電",
+      "entry": 82.8,
+      "exit": 65.6,
+      "ret": -0.2077,
+      "note": "賣出",
+      "weight": 0.0434,
+      "shares": 249,
+      "cost": 20617
+    },
+    {
+      "code": "TWSE:2305",
+      "name": "全友",
+      "entry": 62.5,
+      "exit": 49.4,
+      "ret": -0.2096,
+      "note": "續抱",
+      "weight": 0.043,
+      "shares": 327,
+      "cost": 20437
+    },
+    {
+      "code": "TPEX:6274",
+      "name": "台燿",
+      "entry": 1520.0,
+      "exit": 1200.0,
+      "ret": -0.2105,
+      "note": "賣出",
+      "weight": 0.048,
+      "shares": 15,
+      "cost": 22800
+    },
+    {
+      "code": "TPEX:2221",
+      "name": "大甲",
+      "entry": 190.0,
+      "exit": 148.5,
+      "ret": -0.2184,
+      "note": "續抱",
+      "weight": 0.0456,
+      "shares": 114,
+      "cost": 21660
+    },
+    {
+      "code": "TWSE:7610",
+      "name": "聯友金屬-創",
+      "entry": 1740.0,
+      "exit": 1270.0,
+      "ret": -0.2701,
+      "note": "賣出",
+      "weight": 0.0476,
+      "shares": 13,
+      "cost": 22620
+    },
+    {
+      "code": "TWSE:3055",
+      "name": "蔚華科",
+      "entry": 205.0,
+      "exit": 139.0,
+      "ret": -0.322,
+      "note": "賣出",
+      "weight": 0.0462,
+      "shares": 107,
+      "cost": 21935
+    }
+  ],
+  "holdings_note": "2026-10-01 開盤以盤中零股換股（蔚華科、聯友金屬-創、大甲補簽風險預告書後盤中成交）。結算價：續抱者為 10/30 收盤（續抱進下月），賣出者為 11/2 盤中零股實際成交。權重為成本占比。",
+  "next_holdings": [
+    {
+      "code": "TPEX:4556",
+      "name": "旭然",
+      "entry": 113.5,
+      "shares": 202,
+      "cost": 22927,
+      "kind": "新進",
+      "weight": 0.0508
+    },
+    {
+      "code": "TWSE:2033",
+      "name": "佳大",
+      "entry": 69.7,
+      "shares": 303,
+      "cost": 21119,
+      "kind": "新進",
+      "weight": 0.0468
+    },
+    {
+      "code": "TPEX:2061",
+      "name": "風青",
+      "entry": 60.5,
+      "shares": 349,
+      "cost": 21114,
+      "kind": "新進",
+      "weight": 0.0468
+    },
+    {
+      "code": "TWSE:6834",
+      "name": "天二科技",
+      "entry": 115.0,
+      "shares": 182,
+      "cost": 20930,
+      "kind": "新進",
+      "weight": 0.0464
+    },
+    {
+      "code": "TWSE:2466",
+      "name": "冠西電",
+      "entry": 328.0,
+      "shares": 63,
+      "cost": 20664,
+      "kind": "新進",
+      "weight": 0.0458
+    },
+    {
+      "code": "TWSE:2492",
+      "name": "華新科",
+      "entry": 369.0,
+      "shares": 55,
+      "cost": 20295,
+      "kind": "新進",
+      "weight": 0.045
+    },
+    {
+      "code": "TWSE:6957",
+      "name": "裕慶-KY",
+      "entry": 430.5,
+      "shares": 47,
+      "cost": 20233,
+      "kind": "新進",
+      "weight": 0.0448
+    },
+    {
+      "code": "TWSE:6672",
+      "name": "騰輝電子-KY",
+      "entry": 526.0,
+      "shares": 81,
+      "cost": 42606,
+      "kind": "續抱",
+      "weight": 0.0944
+    },
+    {
+      "code": "TPEX:3441",
+      "name": "聯一光",
+      "entry": 177.5,
+      "shares": 163,
+      "cost": 28932,
+      "kind": "續抱",
+      "weight": 0.0641
+    },
+    {
+      "code": "TWSE:6213",
+      "name": "聯茂",
+      "entry": 687.0,
+      "shares": 41,
+      "cost": 28167,
+      "kind": "續抱",
+      "weight": 0.0624
+    },
+    {
+      "code": "TWSE:1303",
+      "name": "南亞",
+      "entry": 296.0,
+      "shares": 92,
+      "cost": 27232,
+      "kind": "續抱",
+      "weight": 0.0603
+    },
+    {
+      "code": "TWSE:6226",
+      "name": "光鼎",
+      "entry": 37.65,
+      "shares": 702,
+      "cost": 26430,
+      "kind": "續抱",
+      "weight": 0.0586
+    },
+    {
+      "code": "TPEX:3498",
+      "name": "陽程",
+      "entry": 237.5,
+      "shares": 107,
+      "cost": 25412,
+      "kind": "續抱",
+      "weight": 0.0563
+    },
+    {
+      "code": "TPEX:6173",
+      "name": "信昌電",
+      "entry": 270.5,
+      "shares": 78,
+      "cost": 21099,
+      "kind": "續抱",
+      "weight": 0.0468
+    },
+    {
+      "code": "TWSE:3026",
+      "name": "禾伸堂",
+      "entry": 707.0,
+      "shares": 28,
+      "cost": 19796,
+      "kind": "續抱",
+      "weight": 0.0439
+    },
+    {
+      "code": "TPEX:6538",
+      "name": "倉和",
+      "entry": 290.5,
+      "shares": 63,
+      "cost": 18301,
+      "kind": "續抱",
+      "weight": 0.0406
+    },
+    {
+      "code": "TPEX:2221",
+      "name": "大甲",
+      "entry": 148.5,
+      "shares": 114,
+      "cost": 16929,
+      "kind": "續抱",
+      "weight": 0.0375
+    },
+    {
+      "code": "TWSE:8039",
+      "name": "台虹",
+      "entry": 245.0,
+      "shares": 68,
+      "cost": 16660,
+      "kind": "續抱",
+      "weight": 0.0369
+    },
+    {
+      "code": "TWSE:3008",
+      "name": "大立光",
+      "entry": 5430.0,
+      "shares": 3,
+      "cost": 16290,
+      "kind": "續抱",
+      "weight": 0.0361
+    },
+    {
+      "code": "TWSE:2305",
+      "name": "全友",
+      "entry": 49.4,
+      "shares": 327,
+      "cost": 16153,
+      "kind": "續抱",
+      "weight": 0.0358
+    }
+  ],
+  "next_note": "2026-10-30 收盤選股，11/2 開盤以盤中零股執行：賣 7 檔、買 7 檔、續抱 13 檔。旭然於零股薄市撮於漲停價 113.5；冠西電漏單，11/5 以 328 補買（意外低於 10/30 收盤 7%）。續抱者進場價為 10/30 收盤之虛擬結算價，逐月損益可鏈回真實總報酬。",
+  "next_turnover": {
+    "sell": 7,
+    "buy": 7,
+    "keep": 13
+  },
+  "invested_ret": -0.0878
+}

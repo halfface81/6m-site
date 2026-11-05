@@ -154,4 +154,4 @@ tr.dim td .pos,tr.dim td .neg{opacity:.65}
 
 .hint{cursor:help;color:var(--muted);font-size:.8em;font-family:"IBM Plex Mono",monospace;
   border:0;user-select:none}
-.hint:hover{color:var(--seal)}
+.hint:hover,.hint:focus{color:var(--seal);outline:none}

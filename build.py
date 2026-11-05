@@ -126,6 +126,7 @@ def page(title, active, body, root='', bare=False, desc=''):
 {FONTS}
 <link rel="stylesheet" href="{root}assets/site.css">
 <link rel="alternate" type="application/rss+xml" title="6M 動能月誌" href="{root}feed.xml">
+<script src="{root}assets/hint.js" defer></script>
 {THEME_JS}
 </head>
 <body>
@@ -346,22 +347,23 @@ def journal_page(r, vis, bs, rows_all):
 {eyebrow(no(), '成績單', f'累積自 {cum_from}')}
 <div class="tbl"><table>
 <tr><th></th><th>當月</th><th>累積</th></tr>
-<tr><td class="zh">實際帳戶 <span class="hint" title="作者真實資金的對帳結果，以總資產(含現金)為分母">ⓘ</span></td>{cell(acct)}{cell(cum_acct)}</tr>
-<tr><td class="zh">帳戶總值 <span class="hint" title="本期期初 → 期末的實際金額；累積欄為對計畫期初之報酬">ⓘ</span></td>
-<td class="mono">{issue_start:,} → {c.get('account_value', 0):,} 元
-({pct(c.get('account_value', 0)/issue_start - 1, 2)})</td>
-<td class="{cls(c.get('account_value', 1000000)/1000000 - 1)}">對計畫期初 1,000,000：{pct(c.get('account_value', 1000000)/1000000 - 1, 2)}</td></tr>
-<tr><td class="zh">全倉線 <span class="hint" title="20 檔等權籃子滿倉的原始報酬，不含倉位調節；十年牆與煞車都用這條">ⓘ</span></td>{cell(r['full'])}{cell(cum_full)}</tr>
-<tr><td class="zh">等權含息池 <span class="hint" title="同流動性條件的等權含息基準，煞車的對照尺">ⓘ</span></td>{cell(r['bench'])}{cell(cum_bench)}</tr>
-<tr><td class="zh">加權報酬指數 <span class="hint" title="臺灣證交所發行量加權股價報酬指數(含息)，可投資的被動替代">ⓘ</span></td>{cell(r['tr'])}{cell(cum_tr)}</tr>
+<tr><td class="zh">實際帳戶 <span class="hint" tabindex="0" data-tip="作者真實資金的對帳結果，以總資產(含現金)為分母；當月欄為本期期初 → 期末實際金額">ⓘ</span></td>
+<td class="mono">{issue_start:,} → {c.get('account_value', 0):,} 元 ({pct(acct, 2) if acct is not None else '—'})</td>
+<td class="{cls(c.get('account_value', 1000000)/1000000 - 1)}">{pct(c.get('account_value', 1000000)/1000000 - 1, 2)} <span style="color:var(--muted)">對計畫期初</span></td></tr>
+<tr><td class="zh">已投入資金 <span class="hint" tabindex="0" data-tip="只計投入市場的部分(本期倉位 {r['vol_w']*100:.0f}%)；投入金額逐月變動，累積數字無意義，故不列">ⓘ</span></td>
+{cell(c.get('invested_ret'))}<td>—</td></tr>
+
+<tr><td class="zh">全倉線 <span class="hint" tabindex="0" data-tip="20 檔等權籃子滿倉的原始報酬，不含倉位調節；十年牆與煞車都用這條">ⓘ</span></td>{cell(r['full'])}{cell(cum_full)}</tr>
+<tr><td class="zh">等權含息池 <span class="hint" tabindex="0" data-tip="同流動性條件的等權含息基準，煞車的對照尺">ⓘ</span></td>{cell(r['bench'])}{cell(cum_bench)}</tr>
+<tr><td class="zh">加權報酬指數 <span class="hint" tabindex="0" data-tip="臺灣證交所發行量加權股價報酬指數(含息)，可投資的被動替代">ⓘ</span></td>{cell(r['tr'])}{cell(cum_tr)}</tr>
 </table></div>
 <p class="caption">成本口徑：全倉線與實際線均已計交易成本——回測期(2005-03 ~ 2026-08)採
 無折扣牌價(來回 0.585%)，實盤期(2026-09 起)採作者實際費率(來回 0.467%＝單邊手續費
 0.0834%×2＋賣出證交稅 0.3%)；實際帳戶為實付成本；兩項基準依慣例不含成本。</p>
-<p class="caption">帳戶報酬以<b>總資產</b>為分母(含未投入現金)。本月依倉位規則投入
-{r['vol_w']*100:.0f}%(30% 波動目標自動調節)；只看已投入資金，本月報酬為
-{(c.get('invested_ret', 0))*100:+.2f}%，與全倉線的差距見下方拆解。十年牆與煞車皆以全倉線計。
-下月建議倉位 {next_weight([x for x in rows_all if x['ym'] <= r['ym']])*100:.0f}%。</p>"""
+<p class="caption">實際帳戶以<b>總資產</b>為分母(含未投入現金)；本期依倉位規則投入
+{r['vol_w']*100:.0f}%(30% 波動目標自動調節)。已投入資金與全倉線的差距見下方拆解。
+十年牆與煞車皆以全倉線計。下月建議倉位
+{next_weight([x for x in rows_all if x['ym'] <= r['ym']])*100:.0f}%。</p>"""
     if c.get('diff_reason'):
         score += f'<div class="note">執行誤差主因：{c["diff_reason"]}</div>'
 

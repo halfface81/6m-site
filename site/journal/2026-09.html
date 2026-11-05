@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="alternate" type="application/rss+xml" title="6M 動能月誌" href="../feed.xml">
+<script src="../assets/hint.js" defer></script>
 <script>
 (function(){
   var k='6m-theme';
@@ -45,22 +46,23 @@
 <div class="eyebrow"><span class="no">02</span><span class="t">成&nbsp;績&nbsp;單</span><span class="aside">累積自 2026-09</span></div>
 <div class="tbl"><table>
 <tr><th></th><th>當月</th><th>累積</th></tr>
-<tr><td class="zh">實際帳戶 <span class="hint" title="作者真實資金的對帳結果，以總資產(含現金)為分母">ⓘ</span></td><td class="pos">+0.73%</td><td class="pos">+0.73%</td></tr>
-<tr><td class="zh">帳戶總值 <span class="hint" title="本期期初 → 期末的實際金額；累積欄為對計畫期初之報酬">ⓘ</span></td>
-<td class="mono">1,000,000 → 1,007,291 元
-(+0.73%)</td>
-<td class="pos">對計畫期初 1,000,000：+0.73%</td></tr>
-<tr><td class="zh">全倉線 <span class="hint" title="20 檔等權籃子滿倉的原始報酬，不含倉位調節；十年牆與煞車都用這條">ⓘ</span></td><td class="pos">+5.83%</td><td class="pos">+5.83%</td></tr>
-<tr><td class="zh">等權含息池 <span class="hint" title="同流動性條件的等權含息基準，煞車的對照尺">ⓘ</span></td><td class="pos">+3.64%</td><td class="pos">+3.64%</td></tr>
-<tr><td class="zh">加權報酬指數 <span class="hint" title="臺灣證交所發行量加權股價報酬指數(含息)，可投資的被動替代">ⓘ</span></td><td class="pos">+4.09%</td><td class="pos">+4.09%</td></tr>
+<tr><td class="zh">實際帳戶 <span class="hint" tabindex="0" data-tip="作者真實資金的對帳結果，以總資產(含現金)為分母；當月欄為本期期初 → 期末實際金額">ⓘ</span></td>
+<td class="mono">1,000,000 → 1,007,291 元 (+0.73%)</td>
+<td class="pos">+0.73% <span style="color:var(--muted)">對計畫期初</span></td></tr>
+<tr><td class="zh">已投入資金 <span class="hint" tabindex="0" data-tip="只計投入市場的部分(本期倉位 44%)；投入金額逐月變動，累積數字無意義，故不列">ⓘ</span></td>
+<td class="pos">+1.76%</td><td>—</td></tr>
+
+<tr><td class="zh">全倉線 <span class="hint" tabindex="0" data-tip="20 檔等權籃子滿倉的原始報酬，不含倉位調節；十年牆與煞車都用這條">ⓘ</span></td><td class="pos">+5.83%</td><td class="pos">+5.83%</td></tr>
+<tr><td class="zh">等權含息池 <span class="hint" tabindex="0" data-tip="同流動性條件的等權含息基準，煞車的對照尺">ⓘ</span></td><td class="pos">+3.64%</td><td class="pos">+3.64%</td></tr>
+<tr><td class="zh">加權報酬指數 <span class="hint" tabindex="0" data-tip="臺灣證交所發行量加權股價報酬指數(含息)，可投資的被動替代">ⓘ</span></td><td class="pos">+4.09%</td><td class="pos">+4.09%</td></tr>
 </table></div>
 <p class="caption">成本口徑：全倉線與實際線均已計交易成本——回測期(2005-03 ~ 2026-08)採
 無折扣牌價(來回 0.585%)，實盤期(2026-09 起)採作者實際費率(來回 0.467%＝單邊手續費
 0.0834%×2＋賣出證交稅 0.3%)；實際帳戶為實付成本；兩項基準依慣例不含成本。</p>
-<p class="caption">帳戶報酬以<b>總資產</b>為分母(含未投入現金)。本月依倉位規則投入
-44%(30% 波動目標自動調節)；只看已投入資金，本月報酬為
-+1.76%，與全倉線的差距見下方拆解。十年牆與煞車皆以全倉線計。
-下月建議倉位 44%。</p><div class="note">執行誤差主因：對滿倉口徑的 4.0pp 缺口拆解——倉和缺席 2.65pp：模型持有倉和（開盤口徑 +58.9%），帳戶因其連日鎖漲停遞補第 21 名希華（+5.9%）；首月進場滑價與結算口徑 1.38pp：帳戶為 9:10 零股首撮成交，模型基準為 9/1 開盤價，首日跳空之個股均買貴（亞泰金屬 +2.8%、景碩 +7.7% 等）。</div>
+<p class="caption">實際帳戶以<b>總資產</b>為分母(含未投入現金)；本期依倉位規則投入
+44%(30% 波動目標自動調節)。已投入資金與全倉線的差距見下方拆解。
+十年牆與煞車皆以全倉線計。下月建議倉位
+44%。</p><div class="note">執行誤差主因：對滿倉口徑的 4.0pp 缺口拆解——倉和缺席 2.65pp：模型持有倉和（開盤口徑 +58.9%），帳戶因其連日鎖漲停遞補第 21 名希華（+5.9%）；首月進場滑價與結算口徑 1.38pp：帳戶為 9:10 零股首撮成交，模型基準為 9/1 開盤價，首日跳空之個股均買貴（亞泰金屬 +2.8%、景碩 +7.7% 等）。</div>
 <div class="eyebrow"><span class="no">03</span><span class="t">意&nbsp;外&nbsp;與&nbsp;處&nbsp;理</span></div>
 <p>9/1 以盤中零股建倉，19 檔當日全數成交。倉和連兩日開盤鎖漲停買不到，9/2 晚刪單、依遞補規則改買第 21 名希華，9/3 成交 73.9，比原掛限價便宜。亞泰金屬 9/1 鎖漲停，9/2 以 592 補進，較模型基準貴 2.8%，記為首筆漲停稅。</p>
 <div class="eyebrow"><span class="no">04</span><span class="t">下&nbsp;月&nbsp;換&nbsp;股&nbsp;與&nbsp;持&nbsp;倉</span><span class="aside">發佈時已全數成交</span></div>
@@ -110,7 +112,7 @@ border:1.5px solid var(--seal);border-radius:4px;padding:.1rem .5rem;font-weight
 (個股買賣問題不予回覆；內容若於月誌公開引用，一律匿名)。</p><p class="caption">本期勘誤：尚無</p>
 <div class="foot">
   <span>個人研究紀錄，非投資建議。詳見<a href="../about.html">關於頁</a>。</span>
-  <span class="mono">資料截至 2026-10-01</span>
+  <span class="mono">資料截至 2026-11-05</span>
   <div class="links"><a href="../about.html#errata">勘誤</a>
   <a href="../feed.xml">RSS</a><a href="../6m_monthly.csv">CSV</a></div>
 </div></div>
